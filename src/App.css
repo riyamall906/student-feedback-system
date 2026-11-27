@@ -1,0 +1,29 @@
+
+.app {
+  min-height: 100vh;
+  background: #f4f5fb;
+}
+
+.app-header {
+  background: #6254dc;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.app-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.submission-count {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-weight: 600;
+}

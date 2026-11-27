@@ -1,0 +1,108 @@
+
+.feedback-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #f4f5fb;
+}
+
+.feedback-card {
+  width: 100%;
+  max-width: 550px;
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feedback-card h2 {
+  text-align: center;
+  color: #5145cd;
+  margin-bottom: 10px;
+  font-size: 27px;
+}
+
+.feedback-card p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #d6d6e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+  background: white;
+  color: #333;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6254dc;
+  box-shadow: 0 0 0 3px rgba(98, 84, 220, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #6254dc;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #493bc1;
+}
+
+.success-message {
+  text-align: center;
+  color: #15803d !important;
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .feedback-card {
+    padding: 22px;
+  }
+
+  .feedback-card h2 {
+    font-size: 23px;
+  }
+}
