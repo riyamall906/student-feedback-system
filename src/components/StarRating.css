@@ -1,0 +1,31 @@
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #d1d5db;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.star:hover {
+  transform: scale(1.15);
+}
+
+.star.active {
+  color: #f5b301;
+}
+
+.rating-value {
+  font-size: 14px;
+  color: #555;
+  margin-left: 8px;
+  font-weight: 600;
+}
